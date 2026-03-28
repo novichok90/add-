@@ -4,8 +4,189 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Document</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
 </head>
 <body>
-    <h1>Assalamu alaykum</h1>
+   <header>
+    <nav class="flex justify-between max-w-[1400px] m-auto mt-[33px] items-center">
+            <img src="./Logo.png" alt="rasm">
+        <div class="flex gap-[12px]">
+            <button class="w-[143px] h-[38px] rounded-[6px] bg-purple-300">
+                <i style="color: purple;" class="fa-solid fa-location-dot"></i>
+                Porto Alegre, RS
+            </button>
+            <button class="w-[38px] h-[38px] rounded-[6px] bg-yellow-100">
+                <i style="color:orangered" class="fa-solid fa-cart-shopping"></i>
+            </button>
+        </div>
+    </nav>
+    <div class="flex justify-between mt-[74px] items-center max-w-[1400px] m-auto">
+        <div>
+            <h1 class="text-[48px] font-extrabold">Encontre o café perfeito<br>para qualquer hora do dia</h1>
+            <p class="mt-[16px] text-[20px] font-normal">Com o Coffee Delivery você recebe seu café onde estiver, a<br>qualquer hora</p>
+            <div class="grid grid-cols-2 gap-[10px] mt-[66px]">
+                <div class="flex gap-[12px] items-center">
+                    <img src="./Icon.png" alt="">
+                    <p>Compra simples e segura</p>
+                </div>
+                <div class="flex gap-[12px] items-center">
+                    <img src="./Icon (1).png" alt="">
+                    <p>Embalagem mantém o café intacto</p>
+                </div>
+                <div class="flex gap-[12px] items-center">
+                    <img src="./Icon (2).png" alt="">
+                    <p>Entrega rápida e rastreada</p>
+                </div>
+                <div class="flex gap-[12px] items-center">
+                    <img src="./Icon (3).png" alt="">
+                    <p>O café chega fresquinho até você</p>
+                </div>
+            </div>
+        </div>
+        <div>
+            <img src="./Imagem.png" alt="">
+        </div>
+    </div>
+   </header>
+   <main>
+    <section class="max-w-[1400px] m-auto mt-[128px]">
+        <h2 class="text-[32px] text-gray-500 font-extrabold">Nossos cafés</h2>
+       <div class="grid grid-cols-4 justify-center gap-[40px] mt-[54px]">
+         <div class="w-[256px] h-[310px] bg-gray-300 rounded-bl-[36px] rounded-br-[6px] rounded-tl-[6px] rounded-tr-[36px]">
+        <img class="ml-[50px]" src="./Image (9).png" alt="">
+        <button class="w-[81px] h-[21px] bg-yellow-200 rounded-[100px] text-center text-sm ml-[70px] mt-3">Tradicional</button>
+        <h5 class="pl-[30px] text-[20px] text-gray-500 font-bold">Expresso Tradicional</h5>
+        <p class="pl-[20px] text-[14px] text-gray-500 font-normal pt-2">O tradicional café feito com água<br>quente e grãos moídos</p>
+        <div class="flex gap-[20px] ml-[20px] mt-3">
+            <h2 class="text-[24px] text-gray-500 font-extrabold ">$9,90</h2>
+            <button class="w-[72px] h-[38px] bg-gray-400"><i style="color: purple;" class="fa-solid fa-minus"></i>1<i style="color: purple;" class="fa-solid fa-plus"></i></button>
+            <button class="w-[38px] h-[38px] bg-purple-500"><i style="color: white;" class="fa-solid fa-cart-shopping"></i></button>
+        </div>
+        </div>
+         <div class="w-[256px] h-[310px] bg-gray-300 rounded-bl-[36px] rounded-br-[6px] rounded-tl-[6px] rounded-tr-[36px]">
+        <img class="ml-[50px]" src="./Image (9).png" alt="">
+        <button class="w-[81px] h-[21px] bg-yellow-200 rounded-[100px] text-center text-sm ml-[70px] mt-3">Tradicional</button>
+        <h5 class="pl-[30px] text-[20px] text-gray-500 font-bold">Expresso Tradicional</h5>
+        <p class="pl-[20px] text-[14px] text-gray-500 font-normal pt-2">O tradicional café feito com água<br>quente e grãos moídos</p>
+        <div class="flex gap-[20px] ml-[20px] mt-3">
+            <h2 class="text-[24px] text-gray-500 font-extrabold ">$9,90</h2>
+            <button class="w-[72px] h-[38px] bg-gray-400"><i style="color: purple;" class="fa-solid fa-minus"></i>1<i style="color: purple;" class="fa-solid fa-plus"></i></button>
+            <button class="w-[38px] h-[38px] bg-purple-500"><i style="color: white;" class="fa-solid fa-cart-shopping"></i></button>
+        </div>
+        </div>
+         <div class="w-[256px] h-[310px] bg-gray-300 rounded-bl-[36px] rounded-br-[6px] rounded-tl-[6px] rounded-tr-[36px]">
+        <img class="ml-[50px]" src="./Image (9).png" alt="">
+        <button class="w-[81px] h-[21px] bg-yellow-200 rounded-[100px] text-center text-sm ml-[70px] mt-3">Tradicional</button>
+        <h5 class="pl-[30px] text-[20px] text-gray-500 font-bold">Expresso Tradicional</h5>
+        <p class="pl-[20px] text-[14px] text-gray-500 font-normal pt-2">O tradicional café feito com água<br>quente e grãos moídos</p>
+        <div class="flex gap-[20px] ml-[20px] mt-3">
+            <h2 class="text-[24px] text-gray-500 font-extrabold ">$9,90</h2>
+            <button class="w-[72px] h-[38px] bg-gray-400"><i style="color: purple;" class="fa-solid fa-minus"></i>1<i style="color: purple;" class="fa-solid fa-plus"></i></button>
+            <button class="w-[38px] h-[38px] bg-purple-500"><i style="color: white;" class="fa-solid fa-cart-shopping"></i></button>
+        </div>
+        </div>
+         <div class="w-[256px] h-[310px] bg-gray-300 rounded-bl-[36px] rounded-br-[6px] rounded-tl-[6px] rounded-tr-[36px]">
+        <img class="ml-[50px]" src="./Image (9).png" alt="">
+        <button class="w-[81px] h-[21px] bg-yellow-200 rounded-[100px] text-center text-sm ml-[70px] mt-3">Tradicional</button>
+        <h5 class="pl-[30px] text-[20px] text-gray-500 font-bold">Expresso Tradicional</h5>
+        <p class="pl-[20px] text-[14px] text-gray-500 font-normal pt-2">O tradicional café feito com água<br>quente e grãos moídos</p>
+        <div class="flex gap-[20px] ml-[20px] mt-3">
+            <h2 class="text-[24px] text-gray-500 font-extrabold ">$9,90</h2>
+            <button class="w-[72px] h-[38px] bg-gray-400"><i style="color: purple;" class="fa-solid fa-minus"></i>1<i style="color: purple;" class="fa-solid fa-plus"></i></button>
+            <button class="w-[38px] h-[38px] bg-purple-500"><i style="color: white;" class="fa-solid fa-cart-shopping"></i></button>
+        </div>
+        </div>
+         <div class="w-[256px] h-[310px] bg-gray-300 rounded-bl-[36px] rounded-br-[6px] rounded-tl-[6px] rounded-tr-[36px]">
+        <img class="ml-[50px]" src="./Image (9).png" alt="">
+        <button class="w-[81px] h-[21px] bg-yellow-200 rounded-[100px] text-center text-sm ml-[70px] mt-3">Tradicional</button>
+        <h5 class="pl-[30px] text-[20px] text-gray-500 font-bold">Expresso Tradicional</h5>
+        <p class="pl-[20px] text-[14px] text-gray-500 font-normal pt-2">O tradicional café feito com água<br>quente e grãos moídos</p>
+        <div class="flex gap-[20px] ml-[20px] mt-3">
+            <h2 class="text-[24px] text-gray-500 font-extrabold ">$9,90</h2>
+            <button class="w-[72px] h-[38px] bg-gray-400"><i style="color: purple;" class="fa-solid fa-minus"></i>1<i style="color: purple;" class="fa-solid fa-plus"></i></button>
+            <button class="w-[38px] h-[38px] bg-purple-500"><i style="color: white;" class="fa-solid fa-cart-shopping"></i></button>
+        </div>
+        </div>
+         <div class="w-[256px] h-[310px] bg-gray-300 rounded-bl-[36px] rounded-br-[6px] rounded-tl-[6px] rounded-tr-[36px]">
+        <img class="ml-[50px]" src="./Image (9).png" alt="">
+        <button class="w-[81px] h-[21px] bg-yellow-200 rounded-[100px] text-center text-sm ml-[70px] mt-3">Tradicional</button>
+        <h5 class="pl-[30px] text-[20px] text-gray-500 font-bold">Expresso Tradicional</h5>
+        <p class="pl-[20px] text-[14px] text-gray-500 font-normal pt-2">O tradicional café feito com água<br>quente e grãos moídos</p>
+        <div class="flex gap-[20px] ml-[20px] mt-3">
+            <h2 class="text-[24px] text-gray-500 font-extrabold ">$9,90</h2>
+            <button class="w-[72px] h-[38px] bg-gray-400"><i style="color: purple;" class="fa-solid fa-minus"></i>1<i style="color: purple;" class="fa-solid fa-plus"></i></button>
+            <button class="w-[38px] h-[38px] bg-purple-500"><i style="color: white;" class="fa-solid fa-cart-shopping"></i></button>
+        </div>
+        </div>
+         <div class="w-[256px] h-[310px] bg-gray-300 rounded-bl-[36px] rounded-br-[6px] rounded-tl-[6px] rounded-tr-[36px]">
+        <img class="ml-[50px]" src="./Image (9).png" alt="">
+        <button class="w-[81px] h-[21px] bg-yellow-200 rounded-[100px] text-center text-sm ml-[70px] mt-3">Tradicional</button>
+        <h5 class="pl-[30px] text-[20px] text-gray-500 font-bold">Expresso Tradicional</h5>
+        <p class="pl-[20px] text-[14px] text-gray-500 font-normal pt-2">O tradicional café feito com água<br>quente e grãos moídos</p>
+        <div class="flex gap-[20px] ml-[20px] mt-3">
+            <h2 class="text-[24px] text-gray-500 font-extrabold ">$9,90</h2>
+            <button class="w-[72px] h-[38px] bg-gray-400"><i style="color: purple;" class="fa-solid fa-minus"></i>1<i style="color: purple;" class="fa-solid fa-plus"></i></button>
+            <button class="w-[38px] h-[38px] bg-purple-500"><i style="color: white;" class="fa-solid fa-cart-shopping"></i></button>
+        </div>
+        </div>
+         <div class="w-[256px] h-[310px] bg-gray-300 rounded-bl-[36px] rounded-br-[6px] rounded-tl-[6px] rounded-tr-[36px]">
+        <img class="ml-[50px]" src="./Image (9).png" alt="">
+        <button class="w-[81px] h-[21px] bg-yellow-200 rounded-[100px] text-center text-sm ml-[70px] mt-3">Tradicional</button>
+        <h5 class="pl-[30px] text-[20px] text-gray-500 font-bold">Expresso Tradicional</h5>
+        <p class="pl-[20px] text-[14px] text-gray-500 font-normal pt-2">O tradicional café feito com água<br>quente e grãos moídos</p>
+        <div class="flex gap-[20px] ml-[20px] mt-3">
+            <h2 class="text-[24px] text-gray-500 font-extrabold ">$9,90</h2>
+            <button class="w-[72px] h-[38px] bg-gray-400"><i style="color: purple;" class="fa-solid fa-minus"></i>1<i style="color: purple;" class="fa-solid fa-plus"></i></button>
+            <button class="w-[38px] h-[38px] bg-purple-500"><i style="color: white;" class="fa-solid fa-cart-shopping"></i></button>
+        </div>
+        </div>
+         <div class="w-[256px] h-[310px] bg-gray-300 rounded-bl-[36px] rounded-br-[6px] rounded-tl-[6px] rounded-tr-[36px]">
+        <img class="ml-[50px]" src="./Image (9).png" alt="">
+        <button class="w-[81px] h-[21px] bg-yellow-200 rounded-[100px] text-center text-sm ml-[70px] mt-3">Tradicional</button>
+        <h5 class="pl-[30px] text-[20px] text-gray-500 font-bold">Expresso Tradicional</h5>
+        <p class="pl-[20px] text-[14px] text-gray-500 font-normal pt-2">O tradicional café feito com água<br>quente e grãos moídos</p>
+        <div class="flex gap-[20px] ml-[20px] mt-3">
+            <h2 class="text-[24px] text-gray-500 font-extrabold ">$9,90</h2>
+            <button class="w-[72px] h-[38px] bg-gray-400"><i style="color: purple;" class="fa-solid fa-minus"></i>1<i style="color: purple;" class="fa-solid fa-plus"></i></button>
+            <button class="w-[38px] h-[38px] bg-purple-500"><i style="color: white;" class="fa-solid fa-cart-shopping"></i></button>
+        </div>
+        </div>
+         <div class="w-[256px] h-[310px] bg-gray-300 rounded-bl-[36px] rounded-br-[6px] rounded-tl-[6px] rounded-tr-[36px]">
+        <img class="ml-[50px]" src="./Image (9).png" alt="">
+        <button class="w-[81px] h-[21px] bg-yellow-200 rounded-[100px] text-center text-sm ml-[70px] mt-3">Tradicional</button>
+        <h5 class="pl-[30px] text-[20px] text-gray-500 font-bold">Expresso Tradicional</h5>
+        <p class="pl-[20px] text-[14px] text-gray-500 font-normal pt-2">O tradicional café feito com água<br>quente e grãos moídos</p>
+        <div class="flex gap-[20px] ml-[20px] mt-3">
+            <h2 class="text-[24px] text-gray-500 font-extrabold ">$9,90</h2>
+            <button class="w-[72px] h-[38px] bg-gray-400"><i style="color: purple;" class="fa-solid fa-minus"></i>1<i style="color: purple;" class="fa-solid fa-plus"></i></button>
+            <button class="w-[38px] h-[38px] bg-purple-500"><i style="color: white;" class="fa-solid fa-cart-shopping"></i></button>
+        </div>
+        </div>
+         <div class="w-[256px] h-[310px] bg-gray-300 rounded-bl-[36px] rounded-br-[6px] rounded-tl-[6px] rounded-tr-[36px]">
+        <img class="ml-[50px]" src="./Image (9).png" alt="">
+        <button class="w-[81px] h-[21px] bg-yellow-200 rounded-[100px] text-center text-sm ml-[70px] mt-3">Tradicional</button>
+        <h5 class="pl-[30px] text-[20px] text-gray-500 font-bold">Expresso Tradicional</h5>
+        <p class="pl-[20px] text-[14px] text-gray-500 font-normal pt-2">O tradicional café feito com água<br>quente e grãos moídos</p>
+        <div class="flex gap-[20px] ml-[20px] mt-3">
+            <h2 class="text-[24px] text-gray-500 font-extrabold ">$9,90</h2>
+            <button class="w-[72px] h-[38px] bg-gray-400"><i style="color: purple;" class="fa-solid fa-minus"></i>1<i style="color: purple;" class="fa-solid fa-plus"></i></button>
+            <button class="w-[38px] h-[38px] bg-purple-500"><i style="color: white;" class="fa-solid fa-cart-shopping"></i></button>
+        </div>
+        </div>
+         <div class="w-[256px] h-[310px] bg-gray-300 rounded-bl-[36px] rounded-br-[6px] rounded-tl-[6px] rounded-tr-[36px]">
+        <img class="ml-[50px]" src="./Image (9).png" alt="">
+        <button class="w-[81px] h-[21px] bg-yellow-200 rounded-[100px] text-center text-sm ml-[70px] mt-3">Tradicional</button>
+        <h5 class="pl-[30px] text-[20px] text-gray-500 font-bold">Expresso Tradicional</h5>
+        <p class="pl-[20px] text-[14px] text-gray-500 font-normal pt-2">O tradicional café feito com água<br>quente e grãos moídos</p>
+        <div class="flex gap-[20px] ml-[20px] mt-3">
+            <h2 class="text-[24px] text-gray-500 font-extrabold ">$9,90</h2>
+            <button class="w-[72px] h-[38px] bg-gray-400"><i style="color: purple;" class="fa-solid fa-minus"></i>1<i style="color: purple;" class="fa-solid fa-plus"></i></button>
+            <button class="w-[38px] h-[38px] bg-purple-500"><i style="color: white;" class="fa-solid fa-cart-shopping"></i></button>
+        </div>
+        </div>
+       </div>
+    </section>
+   </main>
 </body>
 </html>
